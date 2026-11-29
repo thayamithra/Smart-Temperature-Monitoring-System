@@ -53,6 +53,36 @@ The complete project was designed and successfully demonstrated as an online sim
 | LCD SDA      | A4          |
 | LCD SCL      | A5          |
 
+
+## Temperature Calculation
+
+The TMP36 temperature sensor produces an output voltage based on the surrounding temperature.
+
+- The sensor has an output of 500 mV at 0°C.
+- Its output voltage increases by 10 mV for every 1°C rise in temperature.
+
+Arduino reads this voltage through its analog input pin A0.
+
+### Calculation Formula
+
+First, the Arduino converts the analog reading into voltage:
+
+Voltage = Analog Reading × (5.0 / 1023.0)
+
+Then, the temperature is calculated using:
+
+Temperature (°C) = (Voltage × 100) - 50
+
+### Example
+
+For an output voltage of 0.75 V:
+
+Temperature = (0.75 × 100) - 50
+
+Temperature = 25°C
+
+The calculated temperature is then used to control the LEDs, cooling fan and buzzer.
+
 ## Working Principle
 
 1. The TMP36 sensor detects the surrounding temperature.
