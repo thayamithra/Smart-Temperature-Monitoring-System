@@ -87,6 +87,14 @@ The Smart Temperature Monitoring and Automatic Cooling System was tested using T
 
 All four test cases produced the expected LED indications, fan operation and buzzer response during the simulation.
 
+## Limitations
+
+- The project was developed and tested using Tinkercad Circuits simulation. It has not been validated using physical hardware.
+- The temperature readings depend on the simulated TMP36 sensor.
+- The fan speed percentages represent programmed PWM settings, not actual measured motor RPM.
+- The system uses fixed temperature thresholds to control the LEDs, fan and buzzer.
+- Real-world sensor calibration and performance testing are still required.
+
 ## Team Members
 
 - Thayamithra
