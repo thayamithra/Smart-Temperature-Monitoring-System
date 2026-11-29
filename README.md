@@ -1,2 +1,91 @@
-# Smart-Temperature-Monitoring-System
-Arduino-based temperature monitoring and automatic cooling system simulation
+# Smart Temperature Monitoring and Automatic Cooling System
+
+## About the Project
+
+**ThermoGuard** is an Arduino-based temperature monitoring and automatic cooling system developed as part of the Electronic Design Hackathon 2026.
+
+The project monitors temperature using a TMP36 temperature sensor. Based on the detected temperature, LEDs indicate different temperature levels, a DC motor acts as a cooling fan, and a buzzer provides an alert during overheating.
+
+The complete project was designed and successfully demonstrated as an online simulation using **Tinkercad Circuits** and **Arduino Uno R3**.
+
+## Features
+
+- Monitors temperature using a TMP36 sensor.
+- Displays temperature on a 16×2 LCD.
+- Uses four LEDs to indicate temperature levels.
+- Automatically controls fan speed based on temperature.
+- Activates a buzzer when the temperature reaches 60°C or above.
+
+## Temperature Conditions
+
+| Temperature        | LED Indication | Fan | Buzzer |
+|--------------------|----------------|-----|--------|
+| Below 25°C         |    Green       | OFF |   OFF  |
+| 25°C to below 45°C |   Yellow       | OFF |   OFF  |
+| 45°C to below 60°C |   Orange       | 50% |   OFF  |
+| 60°C and above     |   Red          | 100%|   ON   |
+
+## Components Used
+
+- Arduino Uno R3
+- TMP36 temperature sensor
+- Green, yellow, orange and red LEDs
+- 220Ω resistors
+- 16×2 I2C LCD
+- DC motor
+- 2N2222 transistor
+- 1N4007 diode
+- Active buzzer
+- External 6V supply
+- Tinkercad Circuits
+
+## Pin Connections
+
+| Component    | Arduino Pin |
+|--------------|-------------|
+| TMP36 output | A0          |
+| Green LED    | D2          |
+| Yellow LED   | D3          |
+| Orange LED   | D4          |
+| Fan control  | D5          |
+| Buzzer       | D6          |
+| Red LED      | D7          |
+| LCD SDA      | A4          |
+| LCD SCL      | A5          |
+
+## Working Principle
+
+1. The TMP36 sensor detects the surrounding temperature.
+2. Arduino reads the sensor output and calculates the temperature.
+3. The LCD displays the measured temperature.
+4. LEDs indicate the corresponding temperature range.
+5. The fan automatically operates at the programmed speed when the temperature reaches 45°C.
+6. The buzzer activates when the temperature reaches 60°C or above.
+
+## Simulation
+
+The circuit was designed and tested using Tinkercad Circuits.
+
+**Circuit screenshot:** See the uploaded circuit image in this repository.
+
+## Team Members
+
+- Thayamithra
+- Varshni
+- Tharani
+
+**Team Name:** ThermoGuard
+
+## Event Details
+
+- **Event:** Electronic Design Hackathon 2026
+- **Date:** 28 November 2026
+- **Venue:** Bannari Amman Institute of Technology
+
+## What We Learned
+
+Through this project, we gained experience in Arduino programming, sensor interfacing, circuit connections, working with electronic components, debugging and teamwork.
+
+---
+
+*This repository contains the project code and simulation-related files.*
