@@ -66,7 +66,9 @@ The complete project was designed and successfully demonstrated as an online sim
 
 The circuit was designed and tested using Tinkercad Circuits.
 
-**Circuit screenshot:** See the uploaded circuit image in this repository.
+### Circuit Simulation
+
+![ThermoGuard Circuit](ThermoGuard_Circuit.png)
 
 ## Team Members
 
