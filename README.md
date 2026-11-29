@@ -68,6 +68,25 @@ The circuit was designed and tested using Tinkercad Circuits.
 
 **Circuit screenshot:** See the uploaded circuit image in this repository.
 
+## Test Results
+
+The Smart Temperature Monitoring and Automatic Cooling System was tested using Tinkercad Circuits at four different temperature levels. The observed outputs matched the expected system behaviour in all four test cases.
+
+| Test Case | Temperature | LED Indication | Fan Speed | Buzzer | Result |
+|---|---:|---|---:|---|---|
+| 1 | 24°C | Green | 0% (OFF) | OFF | PASS |
+| 2 | 30°C | Yellow | 0% (OFF) | OFF | PASS |
+| 3 | 50°C | Orange | 50% | OFF | PASS |
+| 4 | 65°C | Red | 100% | ON | PASS |
+
+### Test Summary
+
+- Total test cases: 4
+- Passed: 4
+- Failed: 0
+
+All four test cases produced the expected LED indications, fan operation and buzzer response during the simulation.
+
 ## Team Members
 
 - Thayamithra
